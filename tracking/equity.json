@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-08T16:15:32.414780+00:00",
+  "updated_at": "2026-12-08T16:30:36.065630+00:00",
   "method": "daily-rebalanced equal-weight NAV, 10-trading-day hold per cohort",
   "total_positions_tracked": 4651,
-  "latest_nav": 0.9521,
+  "latest_nav": 0.9517,
   "series": [
     {
       "date": "2026-05-26",
@@ -769,61 +769,61 @@
     {
       "date": "2026-11-24",
       "nav": 0.9391,
-      "daily_return_pct": 1.519,
-      "positions": 189
+      "daily_return_pct": 1.524,
+      "positions": 190
     },
     {
       "date": "2026-11-25",
       "nav": 0.945,
-      "daily_return_pct": 0.625,
-      "positions": 207
+      "daily_return_pct": 0.629,
+      "positions": 208
     },
     {
       "date": "2026-11-27",
-      "nav": 0.9522,
-      "daily_return_pct": 0.77,
-      "positions": 263
+      "nav": 0.9523,
+      "daily_return_pct": 0.771,
+      "positions": 264
     },
     {
       "date": "2026-11-30",
       "nav": 0.9516,
-      "daily_return_pct": -0.072,
+      "daily_return_pct": -0.074,
       "positions": 287
     },
     {
       "date": "2026-12-01",
       "nav": 0.9594,
-      "daily_return_pct": 0.82,
+      "daily_return_pct": 0.818,
       "positions": 310
     },
     {
       "date": "2026-12-02",
-      "nav": 0.9659,
-      "daily_return_pct": 0.685,
+      "nav": 0.966,
+      "daily_return_pct": 0.69,
       "positions": 326
     },
     {
       "date": "2026-12-03",
-      "nav": 0.9624,
-      "daily_return_pct": -0.366,
+      "nav": 0.9625,
+      "daily_return_pct": -0.363,
       "positions": 338
     },
     {
       "date": "2026-12-04",
-      "nav": 0.9616,
-      "daily_return_pct": -0.084,
+      "nav": 0.9617,
+      "daily_return_pct": -0.083,
       "positions": 339
     },
     {
       "date": "2026-12-07",
-      "nav": 0.9555,
-      "daily_return_pct": -0.629,
+      "nav": 0.9556,
+      "daily_return_pct": -0.632,
       "positions": 335
     },
     {
       "date": "2026-12-08",
-      "nav": 0.9521,
-      "daily_return_pct": -0.365,
+      "nav": 0.9517,
+      "daily_return_pct": -0.409,
       "positions": 336
     }
   ]
