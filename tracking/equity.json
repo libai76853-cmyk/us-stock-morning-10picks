@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-18T20:31:16.545932+00:00",
+  "updated_at": "2026-12-18T20:46:18.050183+00:00",
   "method": "daily-rebalanced equal-weight NAV, 10-trading-day hold per cohort",
   "total_positions_tracked": 4916,
-  "latest_nav": 0.9605,
+  "latest_nav": 0.9608,
   "series": [
     {
       "date": "2026-05-26",
@@ -870,8 +870,8 @@
     },
     {
       "date": "2026-12-18",
-      "nav": 0.9605,
-      "daily_return_pct": 1.574,
+      "nav": 0.9608,
+      "daily_return_pct": 1.602,
       "positions": 237
     }
   ]
