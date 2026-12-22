@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T21:14:56.318898+00:00",
+  "updated_at": "2026-12-22T12:32:26.663537+00:00",
   "tracking_window": 10,
   "cohorts": {
     "2026-05-27": {
@@ -252346,7 +252346,7 @@
       "pick_date": "2026-12-08",
       "generated_at": "2026-12-08T02:28:50.426656+00:00",
       "entries_locked": true,
-      "retired": false,
+      "retired": true,
       "picks": [
         {
           "rank": 1,
@@ -252509,7 +252509,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 230.69
+              "close": 230.67
             }
           ]
         },
@@ -252530,9 +252530,9 @@
           "entry_locked": true,
           "stop_price": 90.07,
           "target_price": 112.63,
-          "status": "HOLD",
-          "exit_price": null,
-          "exit_date": null,
+          "status": "TARGET_HIT",
+          "exit_price": 113.44,
+          "exit_date": "2026-12-21",
           "closes": [
             {
               "date": "2026-12-08",
@@ -252808,9 +252808,9 @@
           "entry_locked": true,
           "stop_price": 108.69,
           "target_price": 122.88,
-          "status": "HOLD",
-          "exit_price": null,
-          "exit_date": null,
+          "status": "STOPPED",
+          "exit_price": 105.07,
+          "exit_date": "2026-12-21",
           "closes": [
             {
               "date": "2026-12-08",
@@ -253062,7 +253062,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 81.06
+              "close": 81.05
             }
           ]
         },
@@ -253657,7 +253657,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 241.2
+              "close": 241.25
             }
           ]
         },
@@ -253818,7 +253818,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 109.07
+              "close": 109.08
             }
           ]
         },
@@ -253975,7 +253975,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 37.2
+              "close": 37.19
             }
           ]
         }
@@ -254042,7 +254042,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 230.69
+              "close": 230.67
             }
           ]
         },
@@ -254063,9 +254063,9 @@
           "entry_locked": true,
           "stop_price": 90.22,
           "target_price": 112.99,
-          "status": "HOLD",
-          "exit_price": null,
-          "exit_date": null,
+          "status": "TARGET_HIT",
+          "exit_price": 113.44,
+          "exit_date": "2026-12-21",
           "closes": [
             {
               "date": "2026-12-09",
@@ -254160,7 +254160,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 361.08
+              "close": 360.98
             }
           ]
         },
@@ -254220,9 +254220,9 @@
           "entry_locked": true,
           "stop_price": 112.01,
           "target_price": 126.99,
-          "status": "HOLD",
-          "exit_price": null,
-          "exit_date": null,
+          "status": "STOPPED",
+          "exit_price": 105.07,
+          "exit_date": "2026-12-21",
           "closes": [
             {
               "date": "2026-12-09",
@@ -254352,7 +254352,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 81.06
+              "close": 81.05
             }
           ]
         },
@@ -254696,7 +254696,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 269.03
+              "close": 268.92
             }
           ]
         },
@@ -254794,7 +254794,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 439.8
+              "close": 439.91
             }
           ]
         },
@@ -254958,7 +254958,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 690.43
+              "close": 690.3
             }
           ]
         },
@@ -255190,9 +255190,9 @@
           "entry_locked": true,
           "stop_price": 122.01,
           "target_price": 147.39,
-          "status": "HOLD",
-          "exit_price": null,
-          "exit_date": null,
+          "status": "TARGET_HIT",
+          "exit_price": 148.9,
+          "exit_date": "2026-12-21",
           "closes": [
             {
               "date": "2026-12-09",
@@ -255228,7 +255228,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 148.89
+              "close": 148.9
             }
           ]
         },
@@ -255287,7 +255287,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 109.07
+              "close": 109.08
             }
           ]
         },
@@ -255346,7 +255346,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 37.2
+              "close": 37.19
             }
           ]
         },
@@ -255796,9 +255796,9 @@
           "entry_locked": true,
           "stop_price": 174.9,
           "target_price": 229.95,
-          "status": "HOLD",
-          "exit_price": null,
-          "exit_date": null,
+          "status": "TARGET_HIT",
+          "exit_price": 230.67,
+          "exit_date": "2026-12-21",
           "closes": [
             {
               "date": "2026-12-10",
@@ -255830,7 +255830,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 230.69
+              "close": 230.67
             }
           ]
         },
@@ -255920,7 +255920,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 31.11
+              "close": 31.09
             }
           ]
         },
@@ -255975,7 +255975,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 690.43
+              "close": 690.3
             }
           ]
         },
@@ -256057,7 +256057,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 81.06
+              "close": 81.05
             }
           ]
         },
@@ -256241,7 +256241,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 109.07
+              "close": 109.08
             }
           ]
         },
@@ -256331,7 +256331,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 241.2
+              "close": 241.25
             }
           ]
         },
@@ -256500,9 +256500,9 @@
           "entry_locked": true,
           "stop_price": 87.44,
           "target_price": 110.4,
-          "status": "HOLD",
-          "exit_price": null,
-          "exit_date": null,
+          "status": "TARGET_HIT",
+          "exit_price": 113.44,
+          "exit_date": "2026-12-21",
           "closes": [
             {
               "date": "2026-12-10",
@@ -256651,7 +256651,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 271.99
+              "close": 272.0
             }
           ]
         },
@@ -256788,7 +256788,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 37.2
+              "close": 37.19
             }
           ]
         },
@@ -256995,7 +256995,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 361.08
+              "close": 360.98
             }
           ]
         },
@@ -257132,7 +257132,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 367.9
+              "close": 368.13
             }
           ]
         },
@@ -257183,7 +257183,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 308.52
+              "close": 308.51
             }
           ]
         },
@@ -257234,7 +257234,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 362.45
+              "close": 362.5
             }
           ]
         },
@@ -257437,7 +257437,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 199.3
+              "close": 199.27
             }
           ]
         },
@@ -257641,7 +257641,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 81.06
+              "close": 81.05
             }
           ]
         },
@@ -257743,7 +257743,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 94.03
+              "close": 94.04
             }
           ]
         },
@@ -257794,7 +257794,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 581.49
+              "close": 581.44
             }
           ]
         },
@@ -257845,7 +257845,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 271.99
+              "close": 272.0
             }
           ]
         },
@@ -257866,9 +257866,9 @@
           "entry_locked": true,
           "stop_price": 86.04,
           "target_price": 108.31,
-          "status": "HOLD",
-          "exit_price": null,
-          "exit_date": null,
+          "status": "TARGET_HIT",
+          "exit_price": 113.44,
+          "exit_date": "2026-12-21",
           "closes": [
             {
               "date": "2026-12-11",
@@ -257986,7 +257986,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 265.69
+              "close": 265.7
             }
           ]
         },
@@ -258037,7 +258037,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 1107.04
+              "close": 1107.24
             }
           ]
         },
@@ -258252,7 +258252,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 109.07
+              "close": 109.08
             }
           ]
         },
@@ -258303,7 +258303,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 255.47
+              "close": 255.56
             }
           ]
         },
@@ -258354,7 +258354,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 199.1
+              "close": 199.07
             }
           ]
         },
@@ -258502,7 +258502,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 362.45
+              "close": 362.5
             }
           ]
         },
@@ -258592,7 +258592,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 248.65
+              "close": 248.6
             }
           ]
         },
@@ -258639,7 +258639,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 308.52
+              "close": 308.51
             }
           ]
         },
@@ -258733,7 +258733,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 241.2
+              "close": 241.25
             }
           ]
         },
@@ -258921,7 +258921,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 690.43
+              "close": 690.3
             }
           ]
         },
@@ -258999,7 +258999,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 367.9
+              "close": 368.13
             }
           ]
         },
@@ -259171,7 +259171,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 1107.04
+              "close": 1107.24
             }
           ]
         },
@@ -259218,7 +259218,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 439.8
+              "close": 439.91
             }
           ]
         },
@@ -259265,7 +259265,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 1217.55
+              "close": 1217.41
             }
           ]
         },
@@ -259406,7 +259406,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 265.69
+              "close": 265.7
             }
           ]
         },
@@ -259453,7 +259453,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 379.13
+              "close": 379.08
             }
           ]
         },
@@ -259500,7 +259500,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 109.07
+              "close": 109.08
             }
           ]
         },
@@ -259640,7 +259640,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 106.7
+              "close": 106.69
             }
           ]
         },
@@ -259661,9 +259661,9 @@
           "entry_locked": true,
           "stop_price": 117.07,
           "target_price": 143.83,
-          "status": "HOLD",
-          "exit_price": null,
-          "exit_date": null,
+          "status": "TARGET_HIT",
+          "exit_price": 148.9,
+          "exit_date": "2026-12-21",
           "closes": [
             {
               "date": "2026-12-14",
@@ -259687,7 +259687,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 148.89
+              "close": 148.9
             }
           ]
         },
@@ -259765,7 +259765,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 199.1
+              "close": 199.07
             }
           ]
         },
@@ -259980,7 +259980,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 361.08
+              "close": 360.98
             }
           ]
         },
@@ -260234,7 +260234,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 308.52
+              "close": 308.51
             }
           ]
         },
@@ -260277,7 +260277,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 241.2
+              "close": 241.25
             }
           ]
         },
@@ -260320,7 +260320,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 367.9
+              "close": 368.13
             }
           ]
         },
@@ -260492,7 +260492,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 690.43
+              "close": 690.3
             }
           ]
         },
@@ -260535,7 +260535,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 109.07
+              "close": 109.08
             }
           ]
         },
@@ -260578,7 +260578,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 380.67
+              "close": 380.39
             }
           ]
         },
@@ -260642,9 +260642,9 @@
           "entry_locked": true,
           "stop_price": 119.72,
           "target_price": 144.56,
-          "status": "HOLD",
-          "exit_price": null,
-          "exit_date": null,
+          "status": "TARGET_HIT",
+          "exit_price": 148.9,
+          "exit_date": "2026-12-21",
           "closes": [
             {
               "date": "2026-12-15",
@@ -260664,7 +260664,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 148.89
+              "close": 148.9
             }
           ]
         },
@@ -260789,7 +260789,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 280.42
+              "close": 280.4
             }
           ]
         },
@@ -260832,7 +260832,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 199.3
+              "close": 199.27
             }
           ]
         },
@@ -260853,9 +260853,9 @@
           "entry_locked": true,
           "stop_price": 107.17,
           "target_price": 119.85,
-          "status": "HOLD",
-          "exit_price": null,
-          "exit_date": null,
+          "status": "STOPPED",
+          "exit_price": 104.45,
+          "exit_date": "2026-12-21",
           "closes": [
             {
               "date": "2026-12-15",
@@ -260875,7 +260875,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 104.46
+              "close": 104.45
             }
           ]
         },
@@ -260918,7 +260918,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 1313.71
+              "close": 1314.47
             }
           ]
         },
@@ -261070,7 +261070,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 106.7
+              "close": 106.69
             }
           ]
         },
@@ -261113,7 +261113,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 265.69
+              "close": 265.7
             }
           ]
         },
@@ -261199,7 +261199,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 110.92
+              "close": 110.9
             }
           ]
         },
@@ -261242,7 +261242,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 199.1
+              "close": 199.07
             }
           ]
         }
@@ -261328,7 +261328,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 230.69
+              "close": 230.67
             }
           ]
         },
@@ -261367,7 +261367,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 361.08
+              "close": 360.98
             }
           ]
         },
@@ -261505,9 +261505,9 @@
           "entry_locked": true,
           "stop_price": 110.13,
           "target_price": 125.56,
-          "status": "HOLD",
-          "exit_price": null,
-          "exit_date": null,
+          "status": "STOPPED",
+          "exit_price": 105.07,
+          "exit_date": "2026-12-21",
           "closes": [
             {
               "date": "2026-12-16",
@@ -261601,7 +261601,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 308.52
+              "close": 308.51
             }
           ]
         },
@@ -261640,7 +261640,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 241.2
+              "close": 241.25
             }
           ]
         },
@@ -261679,7 +261679,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 367.9
+              "close": 368.13
             }
           ]
         },
@@ -261874,7 +261874,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 690.43
+              "close": 690.3
             }
           ]
         },
@@ -261913,7 +261913,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 109.07
+              "close": 109.08
             }
           ]
         },
@@ -261952,7 +261952,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 380.67
+              "close": 380.39
             }
           ]
         },
@@ -262012,9 +262012,9 @@
           "entry_locked": true,
           "stop_price": 122.41,
           "target_price": 147.25,
-          "status": "HOLD",
-          "exit_price": null,
-          "exit_date": null,
+          "status": "TARGET_HIT",
+          "exit_price": 148.9,
+          "exit_date": "2026-12-21",
           "closes": [
             {
               "date": "2026-12-16",
@@ -262030,7 +262030,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 148.89
+              "close": 148.9
             }
           ]
         },
@@ -262069,7 +262069,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 195.03
+              "close": 195.08
             }
           ]
         },
@@ -262129,9 +262129,9 @@
           "entry_locked": true,
           "stop_price": 90.61,
           "target_price": 110.38,
-          "status": "HOLD",
-          "exit_price": null,
-          "exit_date": null,
+          "status": "TARGET_HIT",
+          "exit_price": 113.44,
+          "exit_date": "2026-12-21",
           "closes": [
             {
               "date": "2026-12-16",
@@ -262168,9 +262168,9 @@
           "entry_locked": true,
           "stop_price": 104.77,
           "target_price": 117.45,
-          "status": "HOLD",
-          "exit_price": null,
-          "exit_date": null,
+          "status": "STOPPED",
+          "exit_price": 104.45,
+          "exit_date": "2026-12-21",
           "closes": [
             {
               "date": "2026-12-16",
@@ -262186,7 +262186,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 104.46
+              "close": 104.45
             }
           ]
         },
@@ -262225,7 +262225,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 1313.71
+              "close": 1314.47
             }
           ]
         },
@@ -262285,9 +262285,9 @@
           "entry_locked": true,
           "stop_price": 228.66,
           "target_price": 277.74,
-          "status": "HOLD",
-          "exit_price": null,
-          "exit_date": null,
+          "status": "TARGET_HIT",
+          "exit_price": 280.73,
+          "exit_date": "2026-12-21",
           "closes": [
             {
               "date": "2026-12-16",
@@ -262342,7 +262342,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 219.54
+              "close": 219.53
             }
           ]
         },
@@ -262381,7 +262381,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 106.7
+              "close": 106.69
             }
           ]
         },
@@ -262420,7 +262420,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 265.69
+              "close": 265.7
             }
           ]
         },
@@ -262498,7 +262498,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 110.92
+              "close": 110.9
             }
           ]
         },
@@ -262537,7 +262537,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 199.1
+              "close": 199.07
             }
           ]
         }
@@ -262685,7 +262685,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 377.87
+              "close": 377.83
             }
           ]
         },
@@ -262755,7 +262755,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 690.43
+              "close": 690.3
             }
           ]
         },
@@ -262790,7 +262790,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 361.08
+              "close": 360.98
             }
           ]
         },
@@ -262825,7 +262825,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 308.52
+              "close": 308.51
             }
           ]
         },
@@ -262895,7 +262895,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 248.65
+              "close": 248.6
             }
           ]
         },
@@ -262930,7 +262930,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 1217.55
+              "close": 1217.41
             }
           ]
         },
@@ -262951,9 +262951,9 @@
           "entry_locked": true,
           "stop_price": 112.23,
           "target_price": 128.16,
-          "status": "HOLD",
-          "exit_price": null,
-          "exit_date": null,
+          "status": "STOPPED",
+          "exit_price": 105.07,
+          "exit_date": "2026-12-21",
           "closes": [
             {
               "date": "2026-12-17",
@@ -263070,7 +263070,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 380.67
+              "close": 380.39
             }
           ]
         },
@@ -263140,7 +263140,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 581.49
+              "close": 581.44
             }
           ]
         },
@@ -263175,7 +263175,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 367.9
+              "close": 368.13
             }
           ]
         },
@@ -263210,7 +263210,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 439.8
+              "close": 439.91
             }
           ]
         },
@@ -263245,7 +263245,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 224.51
+              "close": 224.52
             }
           ]
         },
@@ -263350,7 +263350,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 1313.71
+              "close": 1314.47
             }
           ]
         },
@@ -263385,7 +263385,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 94.03
+              "close": 94.04
             }
           ]
         },
@@ -263455,7 +263455,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 219.54
+              "close": 219.53
             }
           ]
         },
@@ -263490,7 +263490,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 148.89
+              "close": 148.9
             }
           ]
         },
@@ -263525,7 +263525,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 150.63
+              "close": 150.61
             }
           ]
         },
@@ -263595,7 +263595,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 110.92
+              "close": 110.9
             }
           ]
         },
@@ -263665,7 +263665,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 106.7
+              "close": 106.69
             }
           ]
         },
@@ -263700,7 +263700,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 172.38
+              "close": 172.42
             }
           ]
         }
@@ -263832,7 +263832,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 195.03
+              "close": 195.08
             }
           ]
         },
@@ -263863,7 +263863,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 1217.55
+              "close": 1217.41
             }
           ]
         },
@@ -263894,7 +263894,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 821.97
+              "close": 822.17
             }
           ]
         },
@@ -263925,7 +263925,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 821.39
+              "close": 820.7
             }
           ]
         },
@@ -263956,7 +263956,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 362.45
+              "close": 362.5
             }
           ]
         },
@@ -264018,7 +264018,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 361.08
+              "close": 360.98
             }
           ]
         },
@@ -264080,7 +264080,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 94.03
+              "close": 94.04
             }
           ]
         },
@@ -264111,7 +264111,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 308.52
+              "close": 308.51
             }
           ]
         },
@@ -264235,7 +264235,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 367.9
+              "close": 368.13
             }
           ]
         },
@@ -264390,7 +264390,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 318.12
+              "close": 318.11
             }
           ]
         },
@@ -264421,7 +264421,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 241.2
+              "close": 241.25
             }
           ]
         },
@@ -264483,7 +264483,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 148.89
+              "close": 148.9
             }
           ]
         },
@@ -264514,7 +264514,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 265.69
+              "close": 265.7
             }
           ]
         },
@@ -264545,7 +264545,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 104.46
+              "close": 104.45
             }
           ]
         },
@@ -264576,7 +264576,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 219.54
+              "close": 219.53
             }
           ]
         },
@@ -264607,7 +264607,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 291.07
+              "close": 291.09
             }
           ]
         },
@@ -264638,7 +264638,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 110.92
+              "close": 110.9
             }
           ]
         },
@@ -264700,7 +264700,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 172.38
+              "close": 172.42
             }
           ]
         },
@@ -264731,7 +264731,7 @@
             },
             {
               "date": "2026-12-21",
-              "close": 37.2
+              "close": 37.19
             }
           ]
         }
@@ -264757,7 +264757,7 @@
           "screen_close": 139.86000061035156,
           "entry_atr": 5.694642203194754,
           "entry_price": 146.49,
-          "entry_locked": false,
+          "entry_locked": true,
           "stop_price": 137.95,
           "target_price": 163.57,
           "status": "HOLD",
@@ -264766,7 +264766,7 @@
           "closes": [
             {
               "date": "2026-12-21",
-              "close": 148.89
+              "close": 148.9
             }
           ]
         },
@@ -264784,7 +264784,7 @@
           "screen_close": 78.62000274658203,
           "entry_atr": 3.3078586033412387,
           "entry_price": 79.6,
-          "entry_locked": false,
+          "entry_locked": true,
           "stop_price": 74.64,
           "target_price": 89.52,
           "status": "HOLD",
@@ -264793,7 +264793,7 @@
           "closes": [
             {
               "date": "2026-12-21",
-              "close": 79.18
+              "close": 79.21
             }
           ]
         },
@@ -264811,7 +264811,7 @@
           "screen_close": 273.6700134277344,
           "entry_atr": 11.623929704938616,
           "entry_price": 277.99,
-          "entry_locked": false,
+          "entry_locked": true,
           "stop_price": 260.55,
           "target_price": 312.86,
           "status": "HOLD",
@@ -264837,10 +264837,10 @@
           },
           "screen_close": 204.25999450683594,
           "entry_atr": 8.533499581473214,
-          "entry_price": 206.42,
-          "entry_locked": false,
-          "stop_price": 193.62,
-          "target_price": 232.02,
+          "entry_price": 206.26,
+          "entry_locked": true,
+          "stop_price": 193.46,
+          "target_price": 231.86,
           "status": "HOLD",
           "exit_price": null,
           "exit_date": null,
@@ -264864,10 +264864,10 @@
           },
           "screen_close": 299.8999938964844,
           "entry_atr": 12.582140241350446,
-          "entry_price": 297.29,
-          "entry_locked": false,
-          "stop_price": 278.42,
-          "target_price": 335.04,
+          "entry_price": 297.51,
+          "entry_locked": true,
+          "stop_price": 278.64,
+          "target_price": 335.26,
           "status": "HOLD",
           "exit_price": null,
           "exit_date": null,
@@ -264891,10 +264891,10 @@
           },
           "screen_close": 264.3800048828125,
           "entry_atr": 7.355708530970982,
-          "entry_price": 268.06,
-          "entry_locked": false,
-          "stop_price": 257.03,
-          "target_price": 290.13,
+          "entry_price": 267.86,
+          "entry_locked": true,
+          "stop_price": 256.83,
+          "target_price": 289.93,
           "status": "HOLD",
           "exit_price": null,
           "exit_date": null,
@@ -264919,7 +264919,7 @@
           "screen_close": 246.47000122070312,
           "entry_atr": 7.330713544573102,
           "entry_price": 247.68,
-          "entry_locked": false,
+          "entry_locked": true,
           "stop_price": 236.68,
           "target_price": 269.67,
           "status": "HOLD",
@@ -264928,7 +264928,7 @@
           "closes": [
             {
               "date": "2026-12-21",
-              "close": 248.65
+              "close": 248.6
             }
           ]
         },
@@ -264946,7 +264946,7 @@
           "screen_close": 240.82000732421875,
           "entry_atr": 6.147141592843192,
           "entry_price": 240.89,
-          "entry_locked": false,
+          "entry_locked": true,
           "stop_price": 231.67,
           "target_price": 259.33,
           "status": "HOLD",
@@ -264955,7 +264955,7 @@
           "closes": [
             {
               "date": "2026-12-21",
-              "close": 241.2
+              "close": 241.25
             }
           ]
         },
@@ -264973,7 +264973,7 @@
           "screen_close": 357.3599853515625,
           "entry_atr": 12.227857317243304,
           "entry_price": 357.83,
-          "entry_locked": false,
+          "entry_locked": true,
           "stop_price": 339.49,
           "target_price": 394.51,
           "status": "HOLD",
@@ -264982,7 +264982,7 @@
           "closes": [
             {
               "date": "2026-12-21",
-              "close": 361.08
+              "close": 360.98
             }
           ]
         },
@@ -265000,7 +265000,7 @@
           "screen_close": 141.44000244140625,
           "entry_atr": 3.564284188406808,
           "entry_price": 142.34,
-          "entry_locked": false,
+          "entry_locked": true,
           "stop_price": 136.99,
           "target_price": 153.03,
           "status": "HOLD",
@@ -265009,7 +265009,7 @@
           "closes": [
             {
               "date": "2026-12-21",
-              "close": 143.6
+              "close": 143.57
             }
           ]
         },
@@ -265027,7 +265027,7 @@
           "screen_close": 654.7999877929688,
           "entry_atr": 12.365003313337054,
           "entry_price": 657.24,
-          "entry_locked": false,
+          "entry_locked": true,
           "stop_price": 638.69,
           "target_price": 694.34,
           "status": "HOLD",
@@ -265036,7 +265036,7 @@
           "closes": [
             {
               "date": "2026-12-21",
-              "close": 658.8
+              "close": 658.99
             }
           ]
         },
@@ -265054,7 +265054,7 @@
           "screen_close": 712.4600219726562,
           "entry_atr": 25.733568464006698,
           "entry_price": 725.08,
-          "entry_locked": false,
+          "entry_locked": true,
           "stop_price": 686.48,
           "target_price": 802.28,
           "status": "HOLD",
@@ -265081,7 +265081,7 @@
           "screen_close": 191.80999755859375,
           "entry_atr": 11.54971204485212,
           "entry_price": 193.98,
-          "entry_locked": false,
+          "entry_locked": true,
           "stop_price": 176.66,
           "target_price": 228.63,
           "status": "HOLD",
@@ -265090,7 +265090,7 @@
           "closes": [
             {
               "date": "2026-12-21",
-              "close": 195.03
+              "close": 195.08
             }
           ]
         },
@@ -265108,7 +265108,7 @@
           "screen_close": 78.66000366210938,
           "entry_atr": 2.352856772286551,
           "entry_price": 79.38,
-          "entry_locked": false,
+          "entry_locked": true,
           "stop_price": 75.85,
           "target_price": 86.44,
           "status": "HOLD",
@@ -265117,7 +265117,7 @@
           "closes": [
             {
               "date": "2026-12-21",
-              "close": 77.1
+              "close": 77.07
             }
           ]
         },
@@ -265134,10 +265134,10 @@
           },
           "screen_close": 282.489990234375,
           "entry_atr": 8.497148786272321,
-          "entry_price": 294.46,
-          "entry_locked": false,
-          "stop_price": 281.71,
-          "target_price": 319.95,
+          "entry_price": 294.53,
+          "entry_locked": true,
+          "stop_price": 281.78,
+          "target_price": 320.02,
           "status": "HOLD",
           "exit_price": null,
           "exit_date": null,
@@ -265162,7 +265162,7 @@
           "screen_close": 303.489990234375,
           "entry_atr": 13.764286586216517,
           "entry_price": 304.9,
-          "entry_locked": false,
+          "entry_locked": true,
           "stop_price": 284.25,
           "target_price": 346.19,
           "status": "HOLD",
@@ -265171,7 +265171,7 @@
           "closes": [
             {
               "date": "2026-12-21",
-              "close": 302.81
+              "close": 302.8
             }
           ]
         },
@@ -265189,7 +265189,7 @@
           "screen_close": 817.6599731445312,
           "entry_atr": 40.696358816964285,
           "entry_price": 824.9,
-          "entry_locked": false,
+          "entry_locked": true,
           "stop_price": 763.86,
           "target_price": 946.99,
           "status": "HOLD",
@@ -265198,7 +265198,7 @@
           "closes": [
             {
               "date": "2026-12-21",
-              "close": 821.97
+              "close": 822.17
             }
           ]
         },
@@ -265216,7 +265216,7 @@
           "screen_close": 391.3500061035156,
           "entry_atr": 13.602144513811384,
           "entry_price": 393.3,
-          "entry_locked": false,
+          "entry_locked": true,
           "stop_price": 372.9,
           "target_price": 434.11,
           "status": "HOLD",
@@ -265225,7 +265225,7 @@
           "closes": [
             {
               "date": "2026-12-21",
-              "close": 380.67
+              "close": 380.39
             }
           ]
         },
@@ -265243,7 +265243,7 @@
           "screen_close": 1217.3800048828125,
           "entry_atr": 51.87428501674107,
           "entry_price": 1222.03,
-          "entry_locked": false,
+          "entry_locked": true,
           "stop_price": 1144.22,
           "target_price": 1377.65,
           "status": "HOLD",
@@ -265252,7 +265252,7 @@
           "closes": [
             {
               "date": "2026-12-21",
-              "close": 1217.55
+              "close": 1217.41
             }
           ]
         },
@@ -265270,7 +265270,7 @@
           "screen_close": 85.0999984741211,
           "entry_atr": 2.8850005013602122,
           "entry_price": 86.56,
-          "entry_locked": false,
+          "entry_locked": true,
           "stop_price": 82.23,
           "target_price": 95.22,
           "status": "HOLD",
@@ -265297,7 +265297,7 @@
           "screen_close": 370.69000244140625,
           "entry_atr": 10.431424822126116,
           "entry_price": 365.39,
-          "entry_locked": false,
+          "entry_locked": true,
           "stop_price": 349.74,
           "target_price": 396.68,
           "status": "HOLD",
@@ -265306,7 +265306,7 @@
           "closes": [
             {
               "date": "2026-12-21",
-              "close": 367.9
+              "close": 368.13
             }
           ]
         },
@@ -265324,7 +265324,7 @@
           "screen_close": 266.6600036621094,
           "entry_atr": 9.494286673409599,
           "entry_price": 268.01,
-          "entry_locked": false,
+          "entry_locked": true,
           "stop_price": 253.77,
           "target_price": 296.49,
           "status": "HOLD",
@@ -265333,7 +265333,7 @@
           "closes": [
             {
               "date": "2026-12-21",
-              "close": 265.69
+              "close": 265.7
             }
           ]
         },
@@ -265351,7 +265351,7 @@
           "screen_close": 68.76000213623047,
           "entry_atr": 2.0442848205566406,
           "entry_price": 68.4,
-          "entry_locked": false,
+          "entry_locked": true,
           "stop_price": 65.33,
           "target_price": 74.53,
           "status": "HOLD",
@@ -265377,10 +265377,10 @@
           },
           "screen_close": 491.7099914550781,
           "entry_atr": 28.497713361467635,
-          "entry_price": 497.0,
-          "entry_locked": false,
-          "stop_price": 454.25,
-          "target_price": 582.49,
+          "entry_price": 497.81,
+          "entry_locked": true,
+          "stop_price": 455.06,
+          "target_price": 583.3,
           "status": "HOLD",
           "exit_price": null,
           "exit_date": null,
@@ -265405,7 +265405,7 @@
           "screen_close": 79.1500015258789,
           "entry_atr": 3.529284885951451,
           "entry_price": 78.68,
-          "entry_locked": false,
+          "entry_locked": true,
           "stop_price": 73.39,
           "target_price": 89.27,
           "status": "HOLD",
@@ -265432,7 +265432,7 @@
           "screen_close": 187.33999633789062,
           "entry_atr": 5.4021421160016745,
           "entry_price": 187.6,
-          "entry_locked": false,
+          "entry_locked": true,
           "stop_price": 179.5,
           "target_price": 203.81,
           "status": "HOLD",
@@ -265441,7 +265441,7 @@
           "closes": [
             {
               "date": "2026-12-21",
-              "close": 190.1
+              "close": 190.11
             }
           ]
         },
@@ -265459,7 +265459,7 @@
           "screen_close": 33.31999969482422,
           "entry_atr": 0.9285708836146763,
           "entry_price": 33.07,
-          "entry_locked": false,
+          "entry_locked": true,
           "stop_price": 31.68,
           "target_price": 35.86,
           "status": "HOLD",
@@ -265486,7 +265486,7 @@
           "screen_close": 108.94999694824219,
           "entry_atr": 3.6185711451939175,
           "entry_price": 108.53,
-          "entry_locked": false,
+          "entry_locked": true,
           "stop_price": 103.1,
           "target_price": 119.39,
           "status": "HOLD",
@@ -265495,7 +265495,7 @@
           "closes": [
             {
               "date": "2026-12-21",
-              "close": 110.92
+              "close": 110.9
             }
           ]
         },
@@ -265512,17 +265512,17 @@
           },
           "screen_close": 106.12000274658203,
           "entry_atr": 3.777857099260603,
-          "entry_price": 105.51,
-          "entry_locked": false,
-          "stop_price": 99.84,
-          "target_price": 116.84,
+          "entry_price": 105.52,
+          "entry_locked": true,
+          "stop_price": 99.85,
+          "target_price": 116.85,
           "status": "HOLD",
           "exit_price": null,
           "exit_date": null,
           "closes": [
             {
               "date": "2026-12-21",
-              "close": 106.7
+              "close": 106.69
             }
           ]
         },
@@ -265540,7 +265540,7 @@
           "screen_close": 221.64999389648438,
           "entry_atr": 4.230000087193081,
           "entry_price": 221.05,
-          "entry_locked": false,
+          "entry_locked": true,
           "stop_price": 214.7,
           "target_price": 233.74,
           "status": "HOLD",
@@ -265549,7 +265549,7 @@
           "closes": [
             {
               "date": "2026-12-21",
-              "close": 219.54
+              "close": 219.53
             }
           ]
         },
@@ -265567,7 +265567,7 @@
           "screen_close": 81.5199966430664,
           "entry_atr": 1.604998997279576,
           "entry_price": 81.32,
-          "entry_locked": false,
+          "entry_locked": true,
           "stop_price": 78.91,
           "target_price": 86.13,
           "status": "HOLD",
@@ -265594,7 +265594,7 @@
           "screen_close": 89.70999908447266,
           "entry_atr": 1.996427263532366,
           "entry_price": 89.54,
-          "entry_locked": false,
+          "entry_locked": true,
           "stop_price": 86.55,
           "target_price": 95.53,
           "status": "HOLD",
@@ -265621,7 +265621,7 @@
           "screen_close": 188.1999969482422,
           "entry_atr": 5.211427961077009,
           "entry_price": 187.14,
-          "entry_locked": false,
+          "entry_locked": true,
           "stop_price": 179.32,
           "target_price": 202.77,
           "status": "HOLD",
@@ -265633,6 +265633,740 @@
               "close": 188.45
             }
           ]
+        }
+      ]
+    },
+    "2026-12-22": {
+      "pick_date": "2026-12-22",
+      "generated_at": "2026-12-22T12:32:24.791400+00:00",
+      "entries_locked": false,
+      "retired": false,
+      "picks": [
+        {
+          "rank": 1,
+          "ticker": "MU",
+          "sector": "Technology",
+          "score": 88.0,
+          "components": {
+            "heat": 35,
+            "fund": 32.0,
+            "mom": 12.0,
+            "tech": 9.0
+          },
+          "screen_close": 800.0,
+          "entry_atr": 59.47999790736607,
+          "entry_price": null,
+          "entry_locked": false,
+          "stop_price": null,
+          "target_price": null,
+          "status": "PENDING",
+          "exit_price": null,
+          "exit_date": null,
+          "closes": []
+        },
+        {
+          "rank": 2,
+          "ticker": "VRT",
+          "sector": "Industrials",
+          "score": 79.0,
+          "components": {
+            "heat": 20,
+            "fund": 32.0,
+            "mom": 20.0,
+            "tech": 7.0
+          },
+          "screen_close": 195.0800018310547,
+          "entry_atr": 10.882569449288505,
+          "entry_price": null,
+          "entry_locked": false,
+          "stop_price": null,
+          "target_price": null,
+          "status": "PENDING",
+          "exit_price": null,
+          "exit_date": null,
+          "closes": []
+        },
+        {
+          "rank": 3,
+          "ticker": "NFLX",
+          "sector": "Communication Services",
+          "score": 78.0,
+          "components": {
+            "heat": 35,
+            "fund": 29.0,
+            "mom": 9.0,
+            "tech": 5.0
+          },
+          "screen_close": 63.06999969482422,
+          "entry_atr": 2.021427699497768,
+          "entry_price": null,
+          "entry_locked": false,
+          "stop_price": null,
+          "target_price": null,
+          "status": "PENDING",
+          "exit_price": null,
+          "exit_date": null,
+          "closes": []
+        },
+        {
+          "rank": 4,
+          "ticker": "AMD",
+          "sector": "Technology",
+          "score": 77.0,
+          "components": {
+            "heat": 35,
+            "fund": 11.0,
+            "mom": 15.0,
+            "tech": 16.0
+          },
+          "screen_close": 504.94000244140625,
+          "entry_atr": 31.398570469447545,
+          "entry_price": null,
+          "entry_locked": false,
+          "stop_price": null,
+          "target_price": null,
+          "status": "PENDING",
+          "exit_price": null,
+          "exit_date": null,
+          "closes": []
+        },
+        {
+          "rank": 5,
+          "ticker": "PSX",
+          "sector": "Energy",
+          "score": 77.0,
+          "components": {
+            "heat": 20,
+            "fund": 32.0,
+            "mom": 10.0,
+            "tech": 15.0
+          },
+          "screen_close": 248.60000610351562,
+          "entry_atr": 7.034999302455357,
+          "entry_price": null,
+          "entry_locked": false,
+          "stop_price": null,
+          "target_price": null,
+          "status": "PENDING",
+          "exit_price": null,
+          "exit_date": null,
+          "closes": []
+        },
+        {
+          "rank": 6,
+          "ticker": "APH",
+          "sector": "Technology",
+          "score": 76.0,
+          "components": {
+            "heat": 20,
+            "fund": 27.0,
+            "mom": 10.0,
+            "tech": 19.0
+          },
+          "screen_close": 79.20999908447266,
+          "entry_atr": 3.0528580801827565,
+          "entry_price": null,
+          "entry_locked": false,
+          "stop_price": null,
+          "target_price": null,
+          "status": "PENDING",
+          "exit_price": null,
+          "exit_date": null,
+          "closes": []
+        },
+        {
+          "rank": 7,
+          "ticker": "CEG",
+          "sector": "Utilities",
+          "score": 76.0,
+          "components": {
+            "heat": 20,
+            "fund": 28.0,
+            "mom": 14.0,
+            "tech": 14.0
+          },
+          "screen_close": 280.7300109863281,
+          "entry_atr": 11.294641767229352,
+          "entry_price": null,
+          "entry_locked": false,
+          "stop_price": null,
+          "target_price": null,
+          "status": "PENDING",
+          "exit_price": null,
+          "exit_date": null,
+          "closes": []
+        },
+        {
+          "rank": 8,
+          "ticker": "OKE",
+          "sector": "Energy",
+          "score": 76.0,
+          "components": {
+            "heat": 20,
+            "fund": 28.0,
+            "mom": 8.0,
+            "tech": 20.0
+          },
+          "screen_close": 91.18000030517578,
+          "entry_atr": 2.423571450369699,
+          "entry_price": null,
+          "entry_locked": false,
+          "stop_price": null,
+          "target_price": null,
+          "status": "PENDING",
+          "exit_price": null,
+          "exit_date": null,
+          "closes": []
+        },
+        {
+          "rank": 9,
+          "ticker": "MPC",
+          "sector": "Energy",
+          "score": 75.0,
+          "components": {
+            "heat": 20,
+            "fund": 32.0,
+            "mom": 10.0,
+            "tech": 13.0
+          },
+          "screen_close": 362.5,
+          "entry_atr": 11.997146606445312,
+          "entry_price": null,
+          "entry_locked": false,
+          "stop_price": null,
+          "target_price": null,
+          "status": "PENDING",
+          "exit_price": null,
+          "exit_date": null,
+          "closes": []
+        },
+        {
+          "rank": 10,
+          "ticker": "URI",
+          "sector": "Industrials",
+          "score": 72.0,
+          "components": {
+            "heat": 20,
+            "fund": 24.0,
+            "mom": 10.0,
+            "tech": 18.0
+          },
+          "screen_close": 1107.239990234375,
+          "entry_atr": 45.15641130719866,
+          "entry_price": null,
+          "entry_locked": false,
+          "stop_price": null,
+          "target_price": null,
+          "status": "PENDING",
+          "exit_price": null,
+          "exit_date": null,
+          "closes": []
+        },
+        {
+          "rank": 11,
+          "ticker": "APP",
+          "sector": "Communication Services",
+          "score": 71.0,
+          "components": {
+            "heat": 20,
+            "fund": 32.0,
+            "mom": 8.0,
+            "tech": 11.0
+          },
+          "screen_close": 496.1600036621094,
+          "entry_atr": 27.261928013392858,
+          "entry_price": null,
+          "entry_locked": false,
+          "stop_price": null,
+          "target_price": null,
+          "status": "PENDING",
+          "exit_price": null,
+          "exit_date": null,
+          "closes": []
+        },
+        {
+          "rank": 12,
+          "ticker": "FIX",
+          "sector": "Industrials",
+          "score": 71.0,
+          "components": {
+            "heat": 20,
+            "fund": 32.0,
+            "mom": 15.0,
+            "tech": 4.0
+          },
+          "screen_close": 1217.4100341796875,
+          "entry_atr": 48.88999720982143,
+          "entry_price": null,
+          "entry_locked": false,
+          "stop_price": null,
+          "target_price": null,
+          "status": "PENDING",
+          "exit_price": null,
+          "exit_date": null,
+          "closes": []
+        },
+        {
+          "rank": 13,
+          "ticker": "RMD",
+          "sector": "Healthcare",
+          "score": 71.0,
+          "components": {
+            "heat": 20,
+            "fund": 26.0,
+            "mom": 5.0,
+            "tech": 20.0
+          },
+          "screen_close": 241.25,
+          "entry_atr": 5.969999040876116,
+          "entry_price": null,
+          "entry_locked": false,
+          "stop_price": null,
+          "target_price": null,
+          "status": "PENDING",
+          "exit_price": null,
+          "exit_date": null,
+          "closes": []
+        },
+        {
+          "rank": 14,
+          "ticker": "NUE",
+          "sector": "Basic Materials",
+          "score": 70.0,
+          "components": {
+            "heat": 20,
+            "fund": 20.0,
+            "mom": 10.0,
+            "tech": 20.0
+          },
+          "screen_close": 265.70001220703125,
+          "entry_atr": 9.211430140904017,
+          "entry_price": null,
+          "entry_locked": false,
+          "stop_price": null,
+          "target_price": null,
+          "status": "PENDING",
+          "exit_price": null,
+          "exit_date": null,
+          "closes": []
+        },
+        {
+          "rank": 15,
+          "ticker": "AMZN",
+          "sector": "Consumer Cyclical",
+          "score": 69.0,
+          "components": {
+            "heat": 20,
+            "fund": 24.0,
+            "mom": 6.0,
+            "tech": 19.0
+          },
+          "screen_close": 269.6199951171875,
+          "entry_atr": 6.924995422363281,
+          "entry_price": null,
+          "entry_locked": false,
+          "stop_price": null,
+          "target_price": null,
+          "status": "PENDING",
+          "exit_price": null,
+          "exit_date": null,
+          "closes": []
+        },
+        {
+          "rank": 16,
+          "ticker": "CBOE",
+          "sector": "Financial Services",
+          "score": 68.0,
+          "components": {
+            "heat": 20,
+            "fund": 29.0,
+            "mom": 5.0,
+            "tech": 14.0
+          },
+          "screen_close": 368.1300048828125,
+          "entry_atr": 10.423566545758929,
+          "entry_price": null,
+          "entry_locked": false,
+          "stop_price": null,
+          "target_price": null,
+          "status": "PENDING",
+          "exit_price": null,
+          "exit_date": null,
+          "closes": []
+        },
+        {
+          "rank": 17,
+          "ticker": "RCL",
+          "sector": "Consumer Cyclical",
+          "score": 68.0,
+          "components": {
+            "heat": 20,
+            "fund": 21.0,
+            "mom": 7.0,
+            "tech": 20.0
+          },
+          "screen_close": 318.1099853515625,
+          "entry_atr": 10.9471435546875,
+          "entry_price": null,
+          "entry_locked": false,
+          "stop_price": null,
+          "target_price": null,
+          "status": "PENDING",
+          "exit_price": null,
+          "exit_date": null,
+          "closes": []
+        },
+        {
+          "rank": 18,
+          "ticker": "NCLH",
+          "sector": "Consumer Cyclical",
+          "score": 67.0,
+          "components": {
+            "heat": 20,
+            "fund": 23.0,
+            "mom": 10.0,
+            "tech": 14.0
+          },
+          "screen_close": 19.239999771118164,
+          "entry_atr": 0.7357143674577985,
+          "entry_price": null,
+          "entry_locked": false,
+          "stop_price": null,
+          "target_price": null,
+          "status": "PENDING",
+          "exit_price": null,
+          "exit_date": null,
+          "closes": []
+        },
+        {
+          "rank": 19,
+          "ticker": "DG",
+          "sector": "Consumer Defensive",
+          "score": 66.0,
+          "components": {
+            "heat": 20,
+            "fund": 19.0,
+            "mom": 5.0,
+            "tech": 22.0
+          },
+          "screen_close": 138.99000549316406,
+          "entry_atr": 4.667858123779297,
+          "entry_price": null,
+          "entry_locked": false,
+          "stop_price": null,
+          "target_price": null,
+          "status": "PENDING",
+          "exit_price": null,
+          "exit_date": null,
+          "closes": []
+        },
+        {
+          "rank": 20,
+          "ticker": "META",
+          "sector": "Communication Services",
+          "score": 66.0,
+          "components": {
+            "heat": 20,
+            "fund": 27.0,
+            "mom": 6.0,
+            "tech": 13.0
+          },
+          "screen_close": 722.489990234375,
+          "entry_atr": 25.923566545758927,
+          "entry_price": null,
+          "entry_locked": false,
+          "stop_price": null,
+          "target_price": null,
+          "status": "PENDING",
+          "exit_price": null,
+          "exit_date": null,
+          "closes": []
+        },
+        {
+          "rank": 21,
+          "ticker": "LLY",
+          "sector": "Healthcare",
+          "score": 64.0,
+          "components": {
+            "heat": 20,
+            "fund": 19.0,
+            "mom": 7.0,
+            "tech": 18.0
+          },
+          "screen_close": 1314.469970703125,
+          "entry_atr": 32.594996861049104,
+          "entry_price": null,
+          "entry_locked": false,
+          "stop_price": null,
+          "target_price": null,
+          "status": "PENDING",
+          "exit_price": null,
+          "exit_date": null,
+          "closes": []
+        },
+        {
+          "rank": 22,
+          "ticker": "VST",
+          "sector": "Utilities",
+          "score": 63.0,
+          "components": {
+            "heat": 20,
+            "fund": 27.0,
+            "mom": 10.0,
+            "tech": 6.0
+          },
+          "screen_close": 148.89999389648438,
+          "entry_atr": 6.043213435581753,
+          "entry_price": null,
+          "entry_locked": false,
+          "stop_price": null,
+          "target_price": null,
+          "status": "PENDING",
+          "exit_price": null,
+          "exit_date": null,
+          "closes": []
+        },
+        {
+          "rank": 23,
+          "ticker": "AIZ",
+          "sector": "Financial Services",
+          "score": 62.0,
+          "components": {
+            "heat": 20,
+            "fund": 17.0,
+            "mom": 7.0,
+            "tech": 18.0
+          },
+          "screen_close": 300.489990234375,
+          "entry_atr": 6.230710710797991,
+          "entry_price": null,
+          "entry_locked": false,
+          "stop_price": null,
+          "target_price": null,
+          "status": "PENDING",
+          "exit_price": null,
+          "exit_date": null,
+          "closes": []
+        },
+        {
+          "rank": 24,
+          "ticker": "FDS",
+          "sector": "Financial Services",
+          "score": 62.0,
+          "components": {
+            "heat": 20,
+            "fund": 15.0,
+            "mom": 7.0,
+            "tech": 20.0
+          },
+          "screen_close": 302.79998779296875,
+          "entry_atr": 13.745714460100446,
+          "entry_price": null,
+          "entry_locked": false,
+          "stop_price": null,
+          "target_price": null,
+          "status": "PENDING",
+          "exit_price": null,
+          "exit_date": null,
+          "closes": []
+        },
+        {
+          "rank": 25,
+          "ticker": "KR",
+          "sector": "Consumer Defensive",
+          "score": 59.0,
+          "components": {
+            "heat": 20,
+            "fund": 21.0,
+            "mom": 5.0,
+            "tech": 13.0
+          },
+          "screen_close": 67.38999938964844,
+          "entry_atr": 2.022141592843192,
+          "entry_price": null,
+          "entry_locked": false,
+          "stop_price": null,
+          "target_price": null,
+          "status": "PENDING",
+          "exit_price": null,
+          "exit_date": null,
+          "closes": []
+        },
+        {
+          "rank": 26,
+          "ticker": "CNC",
+          "sector": "Healthcare",
+          "score": 58.0,
+          "components": {
+            "heat": 20,
+            "fund": 8.0,
+            "mom": 16.0,
+            "tech": 14.0
+          },
+          "screen_close": 64.1500015258789,
+          "entry_atr": 2.549285888671875,
+          "entry_price": null,
+          "entry_locked": false,
+          "stop_price": null,
+          "target_price": null,
+          "status": "PENDING",
+          "exit_price": null,
+          "exit_date": null,
+          "closes": []
+        },
+        {
+          "rank": 27,
+          "ticker": "NEM",
+          "sector": "Basic Materials",
+          "score": 58.0,
+          "components": {
+            "heat": 20,
+            "fund": 29.0,
+            "mom": 7.0,
+            "tech": 2.0
+          },
+          "screen_close": 106.69000244140625,
+          "entry_atr": 3.794999803815569,
+          "entry_price": null,
+          "entry_locked": false,
+          "stop_price": null,
+          "target_price": null,
+          "status": "PENDING",
+          "exit_price": null,
+          "exit_date": null,
+          "closes": []
+        },
+        {
+          "rank": 28,
+          "ticker": "NRG",
+          "sector": "Utilities",
+          "score": 58.0,
+          "components": {
+            "heat": 20,
+            "fund": 27.0,
+            "mom": 6.0,
+            "tech": 5.0
+          },
+          "screen_close": 109.08000183105469,
+          "entry_atr": 4.129999433244977,
+          "entry_price": null,
+          "entry_locked": false,
+          "stop_price": null,
+          "target_price": null,
+          "status": "PENDING",
+          "exit_price": null,
+          "exit_date": null,
+          "closes": []
+        },
+        {
+          "rank": 29,
+          "ticker": "SPG",
+          "sector": "Real Estate",
+          "score": 58.0,
+          "components": {
+            "heat": 20,
+            "fund": 19.0,
+            "mom": 7.0,
+            "tech": 12.0
+          },
+          "screen_close": 219.52999877929688,
+          "entry_atr": 4.229286193847656,
+          "entry_price": null,
+          "entry_locked": false,
+          "stop_price": null,
+          "target_price": null,
+          "status": "PENDING",
+          "exit_price": null,
+          "exit_date": null,
+          "closes": []
+        },
+        {
+          "rank": 30,
+          "ticker": "TGT",
+          "sector": "Consumer Defensive",
+          "score": 58.0,
+          "components": {
+            "heat": 20,
+            "fund": 18.0,
+            "mom": 2.0,
+            "tech": 18.0
+          },
+          "screen_close": 159.19000244140625,
+          "entry_atr": 5.526431492396763,
+          "entry_price": null,
+          "entry_locked": false,
+          "stop_price": null,
+          "target_price": null,
+          "status": "PENDING",
+          "exit_price": null,
+          "exit_date": null,
+          "closes": []
+        },
+        {
+          "rank": 31,
+          "ticker": "CF",
+          "sector": "Basic Materials",
+          "score": 57.0,
+          "components": {
+            "heat": 20,
+            "fund": 29.0,
+            "mom": 10.0,
+            "tech": -2.0
+          },
+          "screen_close": 110.9000015258789,
+          "entry_atr": 3.6007140023367747,
+          "entry_price": null,
+          "entry_locked": false,
+          "stop_price": null,
+          "target_price": null,
+          "status": "PENDING",
+          "exit_price": null,
+          "exit_date": null,
+          "closes": []
+        },
+        {
+          "rank": 32,
+          "ticker": "UDR",
+          "sector": "Real Estate",
+          "score": 51.0,
+          "components": {
+            "heat": 20,
+            "fund": 13.0,
+            "mom": -2.0,
+            "tech": 20.0
+          },
+          "screen_close": 37.189998626708984,
+          "entry_atr": 0.6042851039341518,
+          "entry_price": null,
+          "entry_locked": false,
+          "stop_price": null,
+          "target_price": null,
+          "status": "PENDING",
+          "exit_price": null,
+          "exit_date": null,
+          "closes": []
+        },
+        {
+          "rank": 33,
+          "ticker": "HST",
+          "sector": "Real Estate",
+          "score": 48.0,
+          "components": {
+            "heat": 20,
+            "fund": 8.0,
+            "mom": 7.0,
+            "tech": 13.0
+          },
+          "screen_close": 23.850000381469727,
+          "entry_atr": 0.5135714667184013,
+          "entry_price": null,
+          "entry_locked": false,
+          "stop_price": null,
+          "target_price": null,
+          "status": "PENDING",
+          "exit_price": null,
+          "exit_date": null,
+          "closes": []
         }
       ]
     }
