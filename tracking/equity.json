@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-23T18:01:28.144267+00:00",
+  "updated_at": "2026-12-23T18:16:19.874051+00:00",
   "method": "daily-rebalanced equal-weight NAV, 10-trading-day hold per cohort",
-  "total_positions_tracked": 5005,
-  "latest_nav": 0.9694,
+  "total_positions_tracked": 5015,
+  "latest_nav": 0.9688,
   "series": [
     {
       "date": "2026-05-26",
@@ -829,62 +829,62 @@
     {
       "date": "2026-12-09",
       "nav": 0.9626,
-      "daily_return_pct": 0.422,
-      "positions": 335
+      "daily_return_pct": 0.425,
+      "positions": 336
     },
     {
       "date": "2026-12-10",
-      "nav": 0.9344,
-      "daily_return_pct": -2.935,
-      "positions": 334
+      "nav": 0.9343,
+      "daily_return_pct": -2.949,
+      "positions": 336
     },
     {
       "date": "2026-12-11",
-      "nav": 0.9294,
-      "daily_return_pct": -0.533,
-      "positions": 256
+      "nav": 0.9293,
+      "daily_return_pct": -0.529,
+      "positions": 259
     },
     {
       "date": "2026-12-14",
-      "nav": 0.9182,
-      "daily_return_pct": -1.203,
-      "positions": 226
+      "nav": 0.9177,
+      "daily_return_pct": -1.252,
+      "positions": 230
     },
     {
       "date": "2026-12-15",
-      "nav": 0.9124,
-      "daily_return_pct": -0.632,
-      "positions": 210
-    },
-    {
-      "date": "2026-12-16",
-      "nav": 0.9264,
-      "daily_return_pct": 1.534,
-      "positions": 199
-    },
-    {
-      "date": "2026-12-17",
-      "nav": 0.9464,
-      "daily_return_pct": 2.16,
+      "nav": 0.9119,
+      "daily_return_pct": -0.635,
       "positions": 213
     },
     {
+      "date": "2026-12-16",
+      "nav": 0.9257,
+      "daily_return_pct": 1.52,
+      "positions": 202
+    },
+    {
+      "date": "2026-12-17",
+      "nav": 0.9456,
+      "daily_return_pct": 2.151,
+      "positions": 217
+    },
+    {
       "date": "2026-12-18",
-      "nav": 0.9611,
-      "daily_return_pct": 1.546,
-      "positions": 233
+      "nav": 0.9602,
+      "daily_return_pct": 1.543,
+      "positions": 237
     },
     {
       "date": "2026-12-21",
-      "nav": 0.9674,
+      "nav": 0.9666,
       "daily_return_pct": 0.664,
-      "positions": 241
+      "positions": 246
     },
     {
       "date": "2026-12-23",
-      "nav": 0.9694,
-      "daily_return_pct": 0.204,
-      "positions": 277
+      "nav": 0.9688,
+      "daily_return_pct": 0.23,
+      "positions": 284
     }
   ]
 }
