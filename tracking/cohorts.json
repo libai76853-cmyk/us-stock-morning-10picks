@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T14:01:15.972387+00:00",
+  "updated_at": "2026-12-23T14:16:18.523634+00:00",
   "tracking_window": 10,
   "cohorts": {
     "2026-05-27": {
@@ -264844,12 +264844,7 @@
           "status": "HOLD",
           "exit_price": null,
           "exit_date": null,
-          "closes": [
-            {
-              "date": "2026-12-21",
-              "close": 207.04
-            }
-          ]
+          "closes": []
         },
         {
           "rank": 5,
