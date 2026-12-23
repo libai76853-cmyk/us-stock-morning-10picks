@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-23T18:46:17.431594+00:00",
+  "updated_at": "2026-12-23T19:01:17.791357+00:00",
   "method": "daily-rebalanced equal-weight NAV, 10-trading-day hold per cohort",
-  "total_positions_tracked": 5015,
-  "latest_nav": 0.9704,
+  "total_positions_tracked": 5014,
+  "latest_nav": 0.9709,
   "series": [
     {
       "date": "2026-05-26",
@@ -828,62 +828,62 @@
     },
     {
       "date": "2026-12-09",
-      "nav": 0.9626,
-      "daily_return_pct": 0.425,
-      "positions": 336
+      "nav": 0.9627,
+      "daily_return_pct": 0.426,
+      "positions": 335
     },
     {
       "date": "2026-12-10",
-      "nav": 0.9343,
-      "daily_return_pct": -2.949,
-      "positions": 336
+      "nav": 0.9342,
+      "daily_return_pct": -2.954,
+      "positions": 335
     },
     {
       "date": "2026-12-11",
-      "nav": 0.9293,
-      "daily_return_pct": -0.529,
-      "positions": 259
+      "nav": 0.9295,
+      "daily_return_pct": -0.51,
+      "positions": 258
     },
     {
       "date": "2026-12-14",
-      "nav": 0.9177,
+      "nav": 0.9178,
       "daily_return_pct": -1.252,
       "positions": 230
     },
     {
       "date": "2026-12-15",
-      "nav": 0.9119,
+      "nav": 0.912,
       "daily_return_pct": -0.635,
       "positions": 213
     },
     {
       "date": "2026-12-16",
-      "nav": 0.9257,
+      "nav": 0.9258,
       "daily_return_pct": 1.52,
       "positions": 202
     },
     {
       "date": "2026-12-17",
-      "nav": 0.9456,
+      "nav": 0.9458,
       "daily_return_pct": 2.151,
       "positions": 217
     },
     {
       "date": "2026-12-18",
-      "nav": 0.9602,
+      "nav": 0.9604,
       "daily_return_pct": 1.543,
       "positions": 237
     },
     {
       "date": "2026-12-21",
-      "nav": 0.9666,
+      "nav": 0.9667,
       "daily_return_pct": 0.664,
       "positions": 246
     },
     {
       "date": "2026-12-23",
-      "nav": 0.9704,
-      "daily_return_pct": 0.393,
+      "nav": 0.9709,
+      "daily_return_pct": 0.427,
       "positions": 284
     }
   ]
