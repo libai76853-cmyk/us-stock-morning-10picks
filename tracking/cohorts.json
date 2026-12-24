@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T19:07:07.539990+00:00",
+  "updated_at": "2026-12-24T19:16:10.704932+00:00",
   "tracking_window": 10,
   "cohorts": {
     "2026-05-27": {
@@ -269246,20 +269246,7 @@
           "status": "HOLD",
           "exit_price": null,
           "exit_date": null,
-          "closes": [
-            {
-              "date": "2026-12-22",
-              "close": 24.1
-            },
-            {
-              "date": "2026-12-23",
-              "close": 24.04
-            },
-            {
-              "date": "2026-12-24",
-              "close": 23.99
-            }
-          ]
+          "closes": []
         }
       ]
     },
@@ -270281,16 +270268,7 @@
           "status": "HOLD",
           "exit_price": null,
           "exit_date": null,
-          "closes": [
-            {
-              "date": "2026-12-23",
-              "close": 24.04
-            },
-            {
-              "date": "2026-12-24",
-              "close": 23.99
-            }
-          ]
+          "closes": []
         }
       ]
     },
@@ -270340,10 +270318,10 @@
           },
           "screen_close": 140.80999755859375,
           "entry_atr": 7.797143118722098,
-          "entry_price": 140.02,
+          "entry_price": 140.03,
           "entry_locked": false,
-          "stop_price": 128.32,
-          "target_price": 163.41,
+          "stop_price": 128.33,
+          "target_price": 163.42,
           "status": "HOLD",
           "exit_price": null,
           "exit_date": null,
@@ -270583,10 +270561,10 @@
           },
           "screen_close": 107.30000305175781,
           "entry_atr": 4.424999237060547,
-          "entry_price": 107.51,
+          "entry_price": 107.41,
           "entry_locked": false,
-          "stop_price": 100.87,
-          "target_price": 120.78,
+          "stop_price": 100.77,
+          "target_price": 120.68,
           "status": "HOLD",
           "exit_price": null,
           "exit_date": null,
@@ -270826,10 +270804,10 @@
           },
           "screen_close": 252.1199951171875,
           "entry_atr": 19.15357208251953,
-          "entry_price": 254.81,
+          "entry_price": 254.64,
           "entry_locked": false,
-          "stop_price": 226.08,
-          "target_price": 312.27,
+          "stop_price": 225.91,
+          "target_price": 312.1,
           "status": "HOLD",
           "exit_price": null,
           "exit_date": null,
@@ -270853,10 +270831,10 @@
           },
           "screen_close": 169.47999572753906,
           "entry_atr": 4.799284798758371,
-          "entry_price": 170.14,
+          "entry_price": 170.0,
           "entry_locked": false,
-          "stop_price": 162.94,
-          "target_price": 184.54,
+          "stop_price": 162.8,
+          "target_price": 184.4,
           "status": "HOLD",
           "exit_price": null,
           "exit_date": null,
@@ -270988,10 +270966,10 @@
           },
           "screen_close": 141.85000610351562,
           "entry_atr": 4.979282924107143,
-          "entry_price": 142.21,
+          "entry_price": 142.19,
           "entry_locked": false,
-          "stop_price": 134.74,
-          "target_price": 157.15,
+          "stop_price": 134.72,
+          "target_price": 157.13,
           "status": "HOLD",
           "exit_price": null,
           "exit_date": null,
