@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T19:16:15.124814+00:00",
+  "updated_at": "2026-12-25T19:31:16.496257+00:00",
   "tracking_window": 10,
   "cohorts": {
     "2026-05-27": {
@@ -259142,44 +259142,7 @@
           "status": "HOLD",
           "exit_price": null,
           "exit_date": null,
-          "closes": [
-            {
-              "date": "2026-12-14",
-              "close": 239.58
-            },
-            {
-              "date": "2026-12-15",
-              "close": 237.38
-            },
-            {
-              "date": "2026-12-16",
-              "close": 237.42
-            },
-            {
-              "date": "2026-12-17",
-              "close": 237.1
-            },
-            {
-              "date": "2026-12-18",
-              "close": 240.82
-            },
-            {
-              "date": "2026-12-21",
-              "close": 241.25
-            },
-            {
-              "date": "2026-12-22",
-              "close": 238.79
-            },
-            {
-              "date": "2026-12-23",
-              "close": 241.81
-            },
-            {
-              "date": "2026-12-24",
-              "close": 243.21
-            }
-          ]
+          "closes": []
         },
         {
           "rank": 8,
@@ -261006,40 +260969,7 @@
           "status": "HOLD",
           "exit_price": null,
           "exit_date": null,
-          "closes": [
-            {
-              "date": "2026-12-15",
-              "close": 237.38
-            },
-            {
-              "date": "2026-12-16",
-              "close": 237.42
-            },
-            {
-              "date": "2026-12-17",
-              "close": 237.1
-            },
-            {
-              "date": "2026-12-18",
-              "close": 240.82
-            },
-            {
-              "date": "2026-12-21",
-              "close": 241.25
-            },
-            {
-              "date": "2026-12-22",
-              "close": 238.79
-            },
-            {
-              "date": "2026-12-23",
-              "close": 241.81
-            },
-            {
-              "date": "2026-12-24",
-              "close": 243.21
-            }
-          ]
+          "closes": []
         },
         {
           "rank": 11,
@@ -262681,36 +262611,7 @@
           "status": "HOLD",
           "exit_price": null,
           "exit_date": null,
-          "closes": [
-            {
-              "date": "2026-12-16",
-              "close": 237.42
-            },
-            {
-              "date": "2026-12-17",
-              "close": 237.1
-            },
-            {
-              "date": "2026-12-18",
-              "close": 240.82
-            },
-            {
-              "date": "2026-12-21",
-              "close": 241.25
-            },
-            {
-              "date": "2026-12-22",
-              "close": 238.79
-            },
-            {
-              "date": "2026-12-23",
-              "close": 241.81
-            },
-            {
-              "date": "2026-12-24",
-              "close": 243.21
-            }
-          ]
+          "closes": []
         },
         {
           "rank": 11,
@@ -266354,28 +266255,7 @@
           "status": "HOLD",
           "exit_price": null,
           "exit_date": null,
-          "closes": [
-            {
-              "date": "2026-12-18",
-              "close": 240.82
-            },
-            {
-              "date": "2026-12-21",
-              "close": 241.25
-            },
-            {
-              "date": "2026-12-22",
-              "close": 238.79
-            },
-            {
-              "date": "2026-12-23",
-              "close": 241.81
-            },
-            {
-              "date": "2026-12-24",
-              "close": 243.21
-            }
-          ]
+          "closes": []
         },
         {
           "rank": 24,
@@ -267104,24 +266984,7 @@
           "status": "HOLD",
           "exit_price": null,
           "exit_date": null,
-          "closes": [
-            {
-              "date": "2026-12-21",
-              "close": 241.25
-            },
-            {
-              "date": "2026-12-22",
-              "close": 238.79
-            },
-            {
-              "date": "2026-12-23",
-              "close": 241.81
-            },
-            {
-              "date": "2026-12-24",
-              "close": 243.21
-            }
-          ]
+          "closes": []
         },
         {
           "rank": 9,
@@ -268546,20 +268409,7 @@
           "status": "HOLD",
           "exit_price": null,
           "exit_date": null,
-          "closes": [
-            {
-              "date": "2026-12-22",
-              "close": 238.79
-            },
-            {
-              "date": "2026-12-23",
-              "close": 241.81
-            },
-            {
-              "date": "2026-12-24",
-              "close": 243.21
-            }
-          ]
+          "closes": []
         },
         {
           "rank": 14,
@@ -269661,16 +269511,7 @@
           "status": "HOLD",
           "exit_price": null,
           "exit_date": null,
-          "closes": [
-            {
-              "date": "2026-12-23",
-              "close": 241.81
-            },
-            {
-              "date": "2026-12-24",
-              "close": 243.21
-            }
-          ]
+          "closes": []
         },
         {
           "rank": 14,
@@ -270509,12 +270350,7 @@
           "status": "HOLD",
           "exit_price": null,
           "exit_date": null,
-          "closes": [
-            {
-              "date": "2026-12-24",
-              "close": 243.21
-            }
-          ]
+          "closes": []
         },
         {
           "rank": 9,
