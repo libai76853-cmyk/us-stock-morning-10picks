@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-01T14:45:39.963405+00:00",
+  "updated_at": "2027-01-01T15:00:40.502838+00:00",
   "method": "daily-rebalanced equal-weight NAV, 10-trading-day hold per cohort",
-  "total_positions_tracked": 5212,
-  "latest_nav": 0.9579,
+  "total_positions_tracked": 5208,
+  "latest_nav": 0.9585,
   "series": [
     {
       "date": "2026-05-26",
@@ -870,57 +870,57 @@
     },
     {
       "date": "2026-12-18",
-      "nav": 0.9602,
-      "daily_return_pct": 1.543,
-      "positions": 237
+      "nav": 0.9601,
+      "daily_return_pct": 1.528,
+      "positions": 236
     },
     {
       "date": "2026-12-21",
       "nav": 0.9666,
-      "daily_return_pct": 0.664,
-      "positions": 246
+      "daily_return_pct": 0.675,
+      "positions": 245
     },
     {
       "date": "2026-12-22",
-      "nav": 0.9648,
-      "daily_return_pct": -0.181,
-      "positions": 251
+      "nav": 0.965,
+      "daily_return_pct": -0.162,
+      "positions": 249
     },
     {
       "date": "2026-12-23",
-      "nav": 0.9717,
-      "daily_return_pct": 0.713,
-      "positions": 272
+      "nav": 0.972,
+      "daily_return_pct": 0.721,
+      "positions": 269
     },
     {
       "date": "2026-12-24",
-      "nav": 0.9772,
-      "daily_return_pct": 0.569,
-      "positions": 291
+      "nav": 0.9776,
+      "daily_return_pct": 0.577,
+      "positions": 287
     },
     {
       "date": "2026-12-28",
-      "nav": 0.977,
-      "daily_return_pct": -0.025,
-      "positions": 327
+      "nav": 0.9776,
+      "daily_return_pct": 0.004,
+      "positions": 324
     },
     {
       "date": "2026-12-29",
-      "nav": 0.9759,
-      "daily_return_pct": -0.109,
-      "positions": 338
+      "nav": 0.9765,
+      "daily_return_pct": -0.113,
+      "positions": 335
     },
     {
       "date": "2026-12-30",
-      "nav": 0.9663,
-      "daily_return_pct": -0.986,
-      "positions": 343
+      "nav": 0.9666,
+      "daily_return_pct": -1.018,
+      "positions": 339
     },
     {
       "date": "2026-12-31",
-      "nav": 0.9579,
-      "daily_return_pct": -0.868,
-      "positions": 352
+      "nav": 0.9585,
+      "daily_return_pct": -0.832,
+      "positions": 348
     }
   ]
 }
