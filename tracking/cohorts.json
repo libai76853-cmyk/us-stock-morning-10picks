@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T19:00:37.270865+00:00",
+  "updated_at": "2027-01-01T19:15:37.586578+00:00",
   "tracking_window": 10,
   "cohorts": {
     "2026-05-27": {
@@ -276001,24 +276001,7 @@
           "status": "HOLD",
           "exit_price": null,
           "exit_date": null,
-          "closes": [
-            {
-              "date": "2026-12-28",
-              "close": 31.84
-            },
-            {
-              "date": "2026-12-29",
-              "close": 31.89
-            },
-            {
-              "date": "2026-12-30",
-              "close": 30.96
-            },
-            {
-              "date": "2026-12-31",
-              "close": 30.91
-            }
-          ]
+          "closes": []
         },
         {
           "rank": 32,
@@ -277296,24 +277279,7 @@
           "status": "HOLD",
           "exit_price": null,
           "exit_date": null,
-          "closes": [
-            {
-              "date": "2026-12-28",
-              "close": 31.84
-            },
-            {
-              "date": "2026-12-29",
-              "close": 31.89
-            },
-            {
-              "date": "2026-12-30",
-              "close": 30.96
-            },
-            {
-              "date": "2026-12-31",
-              "close": 30.91
-            }
-          ]
+          "closes": []
         },
         {
           "rank": 32,
